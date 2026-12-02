@@ -38,7 +38,7 @@
   "packageManager": "npm@11.14.1",
   "overrides": {
     "path-to-regexp": "^6.2.3",
-    "tar": ">=7.5.7",
+    "tar": "^8.0.0",
     "lodash": ">=4.17.23",
     "minimatch": ">=10.0.1",
     "yaml": ">=2.8.4"
