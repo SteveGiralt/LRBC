@@ -1,7 +1,7 @@
 import type { ImageMetadata } from "astro";
 import truthProject from "../images/bible-studies/truth-project.png";
 import momlife from "../images/bible-studies/momlife.png";
-import ladiesWednesday from "../images/bible-studies/ladies-wednesday-exodus.png";
+import ladiesWednesday from "../images/bible-studies/ladies-wednesday-god-of-freedom.png";
 import ladiesThursdayActs from "../images/bible-studies/ladies-thursday-acts.png";
 import ladiesThursdayEvening from "../images/bible-studies/ladies-thursday-evening.png";
 import mensFraternity from "../images/bible-studies/mens-fraternity.png";
@@ -94,13 +94,13 @@ export const bibleStudies: BibleStudy[] = [
     audience: "women",
     schedule: { day: "Wednesday", start: "10:00", end: "12:00" },
     location: { name: "Lone Rock Bible Church" },
-    startDate: "2026-09-09",
+    startDate: "2027-01-06",
     study: {
-      title: "God of Deliverance: A Study of Exodus 1–18",
+      title: "God of Freedom: A Study of Exodus 19–40",
       author: "Jen Wilkin",
     },
     description:
-      "A women's Bible study walking through the first half of Exodus with Jen Wilkin's God of Deliverance. Together we'll see how God hears, remembers, and rescues His people. Contact Karen for a study guide before the session begins.",
+      "A women's Bible study finishing the Book of Exodus with Jen Wilkin's God of Freedom, a study of Exodus 19–40. Together we'll see how the God who rescued His people now dwells among them. Sign up November 11 through December 13 by contacting Karen Moore or Katy Hofman (406-360-1485) so we can order your study guide.",
     contact: { name: "Karen Moore", phone: "406-381-2730" },
     image: ladiesWednesday,
   },
