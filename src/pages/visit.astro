@@ -1,7 +1,9 @@
 ---
+import { Image } from "astro:assets";
 import ImageHeader from "../components/ImageHeader.astro";
 import QandACard from "../components/QandACard.astro";
 import visit from "../images/pages/visit-building.jpg";
+import nursery from "../images/pages/visit-nursery.jpg";
 import Layout from "../layouts/Layout.astro";
 ---
 
@@ -18,8 +20,9 @@ import Layout from "../layouts/Layout.astro";
 
   <div class="max-w-3xl mx-auto px-6 py-12">
     <p class="scroll-reveal text-center text-lg text-stone/80 mb-12">
-      We'd love to have you join us! Here's what you can expect when you visit
-      Lone Rock Bible Church.
+      We'd love to have you join us! Whether it's your first Sunday or your
+      first time in church, here's what you can expect when you visit Lone Rock
+      Bible Church.
     </p>
     <p class="scroll-reveal text-center text-stone/80 -mt-6">
       <span class="font-semibold text-stone">Sundays at 10:00 AM</span>
@@ -47,6 +50,14 @@ import Layout from "../layouts/Layout.astro";
     Yes! Nursery is available beginning at 9:45 AM for children up to 3 years.
     For children 4 through age 11 we offer Kids Sunday School during the main
     service. Kids are dismissed right before the sermon.
+    <Image
+      src={nursery}
+      alt="Kids playing together with a toddler in the church nursery"
+      class="mt-5 w-full max-w-md rounded-xl shadow-md aspect-[3/2] object-cover"
+      quality={80}
+      widths={[400, 600, 900]}
+      sizes="(max-width: 640px) 100vw, 448px"
+    />
   </QandACard>
 
   <QandACard q="What about teens?">

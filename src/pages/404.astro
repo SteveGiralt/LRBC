@@ -8,15 +8,23 @@ import Layout from "../layouts/Layout.astro";
       <p class="text-accent font-medium text-sm uppercase tracking-wider mb-4">Page Not Found</p>
       <h1 class="font-serif text-7xl text-stone mb-4">404</h1>
       <p class="text-lg text-stone/70 mb-8">
-        Unfortunately, the page you requested could not be found. This may be
-        due to a misspelled URL or the page being removed.
+        We couldn't find that page &mdash; but you're still welcome here. The
+        link may be misspelled or the page may have moved.
       </p>
-      <a
-        href="/"
-        class="inline-flex items-center justify-center px-8 py-3 bg-primary text-cream font-medium rounded-lg hover:bg-primary-hover transition-colors duration-200"
-      >
-        Return Home
-      </a>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="/"
+          class="inline-flex items-center justify-center px-8 py-3 bg-primary text-cream font-medium rounded-lg hover:bg-primary-hover transition-colors duration-200"
+        >
+          Return Home
+        </a>
+        <a
+          href="/visit"
+          class="inline-flex items-center justify-center px-8 py-3 bg-white text-stone font-medium rounded-lg border border-sand hover:bg-sand transition-colors duration-200"
+        >
+          Plan a Visit
+        </a>
+      </div>
     </div>
   </div>
 </Layout>
