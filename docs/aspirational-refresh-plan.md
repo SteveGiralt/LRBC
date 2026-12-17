@@ -73,24 +73,25 @@ All photos will be resized for the web (sources are 4–25 MB each).
 
 1. **Youth group on a Wednesday night.** Teens playing a game, laughing, in a discussion circle. Wide/landscape. This is the replacement for the VBS interim.
 2. **Small-group Bible study around a table.** Women's or men's study, open Bibles and coffee, people talking to each other (not posed). For the Bible Studies header. Bonus: the men's breakfast at Frontier Café, which is very hometown.
-3. **Serving the community.** A meal, a work day, helping a neighbor, anything local. For the "Love Others" / "Impact the World" cards.
-4. **Missions.** Any Oaxaca work-team photo, or a visiting missionary with the congregation. For the Missions header and the Impact the World card.
-5. **Greeter at the front door.** Someone welcoming a family as they arrive, with the building visible. The ideal Visit header.
+3. **A tall (portrait) Sunday worship shot for the homepage on phones.** Phones show a tall, narrow slice of the hero. Shoot vertically from the center aisle or balcony with the cross and stage in the upper half and the congregation in the lower half, where the title text sits. Avoid long exposures so the chandeliers don't streak or flare, and keep holiday decor out of frame.
+4. **Serving the community.** A meal, a work day, helping a neighbor, anything local. For the "Love Others" / "Impact the World" cards.
+5. **Missions.** Any Oaxaca work-team photo, or a visiting missionary with the congregation. For the Missions header and the Impact the World card.
+6. **Greeter at the front door.** Someone welcoming a family as they arrive, with the building visible. The ideal Visit header.
 
 ### Priority 2: upgrades to slots that have a decent interim
 
-6. **Pastors/elders together**, casual, outdoors or in the foyer. Pastors header.
-7. **Kids' Sunday School in action.** A teacher with kids, a craft, a lesson. For the Visit page "Children" section.
-8. **Nursery welcome.** A volunteer receiving a child from a parent at check-in. Reassures young families.
-9. **Coffee / foyer fellowship, non-holiday.** Wide, several conversations. Alternate for Love Others.
-10. **Exterior in summer**, green grass, people walking in on a Sunday morning.
+7. **Pastors/elders together**, casual, outdoors or in the foyer. Pastors header.
+8. **Kids' Sunday School in action.** A teacher with kids, a craft, a lesson. For the Visit page "Children" section.
+9. **Nursery welcome.** A volunteer receiving a child from a parent at check-in. Reassures young families.
+10. **Coffee / foyer fellowship, non-holiday.** Wide, several conversations. Alternate for Love Others.
+11. **Exterior in summer**, green grass, people walking in on a Sunday morning.
 
 ### Priority 3: nice to have
 
-11. Baptism (if/when one happens).
-12. Church events: picnic, potluck, VBS (more wide shots).
-13. Worship from the side or stage, faces visible (most current worship shots are from behind).
-14. Hands-on details: a Bible open on a lap, a coffee cup, a child's drawing. Useful as card backgrounds.
+12. Baptism (if/when one happens).
+13. Church events: picnic, potluck, VBS (more wide shots).
+14. Worship from the side or stage, faces visible (most current worship shots are from behind).
+15. Hands-on details: a Bible open on a lap, a coffee cup, a child's drawing. Useful as card backgrounds.
 
 **Please deliver without watermarks**, full resolution.
 
