@@ -100,7 +100,7 @@ export const bibleStudies: BibleStudy[] = [
       author: "Jen Wilkin",
     },
     description:
-      "A women's Bible study finishing the Book of Exodus with Jen Wilkin's God of Freedom, a study of Exodus 19–40. Together we'll see how the God who rescued His people now dwells among them. Sign up November 11 through December 13 by contacting Karen Moore or Katy Hofman (406-360-1485) so we can order your study guide.",
+      "A women's Bible study finishing the Book of Exodus with Jen Wilkin's God of Freedom, a study of Exodus 19–40. Together we'll see how the God who rescued His people now dwells among them. To order a study guide, contact Karen Moore or Katy Hofman (406-360-1485) before January 6.",
     contact: { name: "Karen Moore", phone: "406-381-2730" },
     image: ladiesWednesday,
   },
@@ -181,7 +181,7 @@ export const bibleStudies: BibleStudy[] = [
 export const audienceLabels: Record<Audience, { heading: string; blurb: string }> = {
   everyone: {
     heading: "Sunday Morning",
-    blurb: "Adult Bible training before the worship service. All ages welcome.",
+    blurb: "Adult Bible training before the worship service. All adults welcome.",
   },
   women: {
     heading: "Women's Bible Studies",

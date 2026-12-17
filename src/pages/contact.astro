@@ -12,10 +12,30 @@ const web3APIkey = import.meta.env.PUBLIC_FORM_API_KEY;
   <ImageHeader
     title="Contact Us"
     image={contactImage}
-    alt="Wooden mailboxes representing church communication and connection"
+    alt="Hands holding a smartphone"
   />
 
   <div class="max-w-2xl mx-auto px-6 py-12">
+    <div class="scroll-reveal flex flex-col sm:flex-row sm:justify-center gap-6 sm:gap-12 text-center mb-10 text-stone/80">
+      <div>
+        <h2 class="font-serif text-lg text-stone mb-1">Visit</h2>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Lone+Rock+Bible+Church+1142+Three+Mile+Creek+Rd+Stevensville+MT+59870"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-primary hover:underline"
+        >1142 Three Mile Creek Rd<br />Stevensville, MT 59870</a>
+      </div>
+      <div>
+        <h2 class="font-serif text-lg text-stone mb-1">Call</h2>
+        <a href="tel:+14067772592" class="text-primary hover:underline">406.777.2592</a>
+      </div>
+      <div>
+        <h2 class="font-serif text-lg text-stone mb-1">Email</h2>
+        <a href="mailto:info@lonerockbiblechurch.com" class="text-primary hover:underline">info@lonerockbiblechurch.com</a>
+      </div>
+    </div>
+
     <div class="scroll-reveal bg-sand/50 rounded-xl p-8 border border-sand">
       <h2 class="font-serif text-2xl text-stone mb-2 text-center">Send Us a Message</h2>
       <p class="text-stone/60 text-sm text-center mb-8">
