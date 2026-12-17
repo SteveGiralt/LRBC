@@ -166,7 +166,7 @@ export const bibleStudies: BibleStudy[] = [
     id: "youth-group",
     name: "Lone Rock Youth Group",
     audience: "youth",
-    schedule: { day: "Wednesday", start: "18:30", end: "20:00" },
+    schedule: { day: "Wednesday", start: "18:30", end: "20:30" },
     location: { name: "Lone Rock Bible Church" },
     startDate: "2026-09-09",
     study: { title: "The Character of God" },
