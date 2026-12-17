@@ -4,8 +4,10 @@ interface Props {
   image: ImageMetadata;
   alt?: string;
   title: string;
+  /** CSS object-position, e.g. "center 30%", to keep faces in frame in the wide crop */
+  position?: string;
 }
-const { image, alt, title } = Astro.props;
+const { image, alt, title, position = "center" } = Astro.props;
 ---
 
 <div class="relative w-full h-72 md:h-80 lg:h-96 overflow-hidden">
@@ -13,6 +15,7 @@ const { image, alt, title } = Astro.props;
     src={image}
     alt={alt ?? title}
     class="w-full h-full object-cover"
+    style={`object-position: ${position}`}
     loading="eager"
     quality={80}
     widths={[640, 1024, 1440, 1920]}

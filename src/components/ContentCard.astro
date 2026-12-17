@@ -7,8 +7,10 @@ interface Props {
   title: string;
   loading?: "lazy" | "eager";
   reverse?: boolean;
+  /** CSS object-position, e.g. "center 30%" */
+  position?: string;
 }
-const { image, alt, title, loading = "lazy", reverse = false } = Astro.props;
+const { image, alt, title, loading = "lazy", reverse = false, position = "center" } = Astro.props;
 ---
 
 <section class="scroll-reveal">
@@ -21,6 +23,7 @@ const { image, alt, title, loading = "lazy", reverse = false } = Astro.props;
             src={image}
             alt={alt ?? title}
             class="w-full h-64 md:h-80 object-cover hover:scale-105 transition-transform duration-700"
+            style={`object-position: ${position}`}
             loading={loading}
             quality={80}
             widths={[360, 540, 720]}
