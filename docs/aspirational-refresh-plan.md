@@ -122,6 +122,15 @@ Done in two passes so each can be reviewed in the browser before merge.
 - **Default meta description:** change "Purposing to…" to "A church family serving Lone Rock, Stevensville and the Bitterroot Valley…" Keep the three keys.
 - **New OG image** built from a real photo.
 
+### Second photo batch (2026-12-29)
+
+- **Visit header:** `1B9A4480-2` (building, golden light). Added `1B9A4647` (greeter at the door) and `1B9A4690` (nursery helper) in the page body.
+- **Contact header:** `1B9A4772` (building in snow). Swap out in spring.
+- **Pastors header:** `JCW_4148` (men serving communion). Tried `1B9A4669` (congregation, faces visible), not used.
+- **Tried, not used:** `1B9A4731` (unflattering expression), the river baptism photos (too tight at 4:1), `1B9A4414` (watermark), `1B9A4686` (child's name tag is readable).
+- **Still needed:** pastors/elders together, casual and smiling, framed wide; youth group night, adult small group around a table, portrait worship shot for the phone hero.
+- **Consent:** confirmed for the children in `1B9A4690`.
+
 ### Later, as new photos arrive
 
 - Replace the interim picks (Impact the World, Youth, Visit) with the Priority 1 shots.
